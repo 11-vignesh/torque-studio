@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root { --bg: #f1f2f4; --fg: #14161a; --card: #ffffff; }
+.dark { --bg: #0c0d10; --fg: #f1f2f4; --card: #1a1d23; color-scheme: dark; }
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-fg: var(--fg);
+  --color-card: var(--card);
+  --color-signal: #ffd43b;
+  --color-accent: #c81e1e;
+  --color-steel: #3d4654;
+  --font-sans: var(--font-main), sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--fg); }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+
+.car { animation: drive 1.4s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes drive { from { transform: translateX(-110%); } }
+@media (prefers-reduced-motion: reduce) { .car { animation: none; } }
