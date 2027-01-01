@@ -1,7 +1,6 @@
 # Torque Studio: Design Agency Homepage
 
-Live demo: <add your Vercel link>
-
+Live demo: https://torque-studio-chi.vercel.app/
 ## Setup
 Requires Node.js 20.9 or newer.
 
